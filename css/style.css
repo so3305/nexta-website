@@ -299,7 +299,7 @@ address { font-style: normal; }
   background-color: #0B1D0F;
   background-image:
     linear-gradient(135deg, rgba(11, 20, 30, 0.94) 0%, rgba(5, 90, 50, 0.35) 100%),
-    url('../images/hero-bg.png');
+    url('../images/hero-bg.png?v=2');
   background-size: cover;
   background-position: center;
 }
@@ -745,7 +745,7 @@ address { font-style: normal; }
   background-color: #072510;
   background-image:
     linear-gradient(135deg, rgba(11, 20, 16, 0.93) 0%, rgba(5, 80, 45, 0.72) 100%),
-    url('../images/recruit-bg.jpg');
+    url('../images/recruit-bg.jpg?v=2');
   background-size: cover;
   background-position: center;
 }
